@@ -55,6 +55,12 @@ the map builder is a pipeline: photos are decoded on the processor while the gra
 photo is read once, and only videos' keyframes are decoded. On a laptop RTX 3050 Ti a map is made at about 230 photos a
 second (big 20+ MP JPEGs are limited by decoding, about 66 a second).
 
+## Download
+
+Ready-made builds for Linux (x86_64) and Apple silicon Macs are on the
+[Releases](https://github.com/ronikiienko/photo-map/releases) page. The Mac app isn't signed by Apple: the first time,
+right-click it and pick Open.
+
 ## Build and run
 
     cargo run --release
